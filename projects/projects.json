@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ZappyCart",
+    "desc": "A full-stack e-commerce platform streamlining product discovery and end-to-end order processing. Technologies: React, Redux, Node.js, Express, MongoDB, Firebase, Stripe, Cloudinary.",
+    "image": "reactprojects",
+    "category": "mern",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/toadSage45/ZappyCart"
+    }
+  },
+  {
+    "name": "ZappySearch",
+    "desc": "Lost and found app enabling users to report, locate, and recover items via real-time chat and location tagging. Technologies: Jetpack Compose, Hilt, Firebase (Auth and Firestore), RoomDB, Google Maps API.",
+    "image": "sppuprepandroid",
+    "category": "android",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/toadSage45/ZappySearch"
+    }
+  },
+  {
+    "name": "SwiftGo",
+    "desc": "Real-time ride booking platform connecting commuters with nearby captains and managing trips securely. Technologies: React.js, Node.js, Express.js, MongoDB, Socket.io, Google Maps API.",
+    "image": "webuiclones",
+    "category": "mern",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/toadSage45/ZappySearch"
+    }
+  }
+]
