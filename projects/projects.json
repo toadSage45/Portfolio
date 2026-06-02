@@ -1,18 +1,18 @@
 [
   {
     "name": "ZappyCart",
-    "desc": "A full-stack e-commerce platform streamlining product discovery and end-to-end order processing. Technologies: React, Redux, Node.js, Express, MongoDB, Firebase, Stripe, Cloudinary.",
-    "image": "reactprojects",
+    "desc": "A full-stack e-commerce platform streamlining product discovery and end-to-end order processing. Features admin dashboard, Stripe payments, real-time stock validation, cart, and wishlist.",
+    "image": "zappycart.svg",
     "category": "mern",
     "links": {
-      "view": "#",
+      "view": "https://zappycartmnnit.netlify.app/",
       "code": "https://github.com/toadSage45/ZappyCart"
     }
   },
   {
     "name": "ZappySearch",
-    "desc": "Lost and found app enabling users to report, locate, and recover items via real-time chat and location tagging. Technologies: Jetpack Compose, Hilt, Firebase (Auth and Firestore), RoomDB, Google Maps API.",
-    "image": "sppuprepandroid",
+    "desc": "Lost and found Android app enabling users to report, locate, and recover items via real-time chat and location tagging. Built with Clean Architecture, Hilt DI, and offline-first sync.",
+    "image": "zappysearch.svg",
     "category": "android",
     "links": {
       "view": "#",
@@ -21,12 +21,12 @@
   },
   {
     "name": "SwiftGo",
-    "desc": "Real-time ride booking platform connecting commuters with nearby captains and managing trips securely. Technologies: React.js, Node.js, Express.js, MongoDB, Socket.io, Google Maps API.",
-    "image": "webuiclones",
+    "desc": "Real-time ride booking platform connecting commuters with nearby captains and managing trips securely. Features live location tracking, Socket.io real-time updates, and Google Maps integration.",
+    "image": "swiftgo.svg",
     "category": "mern",
     "links": {
       "view": "#",
-      "code": "https://github.com/toadSage45/ZappySearch"
+      "code": "#"
     }
   }
 ]

@@ -1,0 +1,71 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a0533"/>
+      <stop offset="50%" stop-color="#2d1b69"/>
+      <stop offset="100%" stop-color="#0d1b39"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="glowG" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bgG)"/>
+
+  <!-- Background glow -->
+  <ellipse cx="400" cy="150" rx="200" ry="160" fill="url(#glowG)"/>
+
+  <!-- Decorative speed lines (horizontal) -->
+  <line x1="0"   y1="130" x2="150" y2="130" stroke="#A78BFA" stroke-width="1.5" opacity="0.12"/>
+  <line x1="0"   y1="150" x2="110" y2="150" stroke="#A78BFA" stroke-width="1"   opacity="0.09"/>
+  <line x1="0"   y1="170" x2="130" y2="170" stroke="#A78BFA" stroke-width="1"   opacity="0.07"/>
+  <line x1="650" y1="130" x2="800" y2="130" stroke="#A78BFA" stroke-width="1.5" opacity="0.12"/>
+  <line x1="690" y1="150" x2="800" y2="150" stroke="#A78BFA" stroke-width="1"   opacity="0.09"/>
+  <line x1="670" y1="170" x2="800" y2="170" stroke="#A78BFA" stroke-width="1"   opacity="0.07"/>
+
+  <!-- Decorative circles -->
+  <circle cx="700" cy="60"  r="140" fill="#7C3AED" opacity="0.07"/>
+  <circle cx="100" cy="360" r="100" fill="#4C1D95" opacity="0.08"/>
+
+  <!-- Lightning bolt / speed icon -->
+  <path d="M418,55 L378,132 L406,132 L366,195 L458,108 L430,108 Z"
+        fill="url(#boltGrad)" opacity="0.95"
+        stroke="#c4b5fd" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Title -->
+  <text x="400" y="232" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="50" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">SwiftGo</text>
+
+  <!-- Tagline -->
+  <text x="400" y="263" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#a99cc8" text-anchor="middle">Real-Time Ride Booking Platform</text>
+
+  <!-- Divider -->
+  <rect x="310" y="278" width="180" height="2" rx="1" fill="#A78BFA" opacity="0.5"/>
+
+  <!-- Tech badge row -->
+  <rect x="113" y="295" width="75"  height="26" rx="13" fill="#61DAFB" opacity="0.13"/>
+  <text x="150"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#61DAFB" text-anchor="middle" font-weight="700">React</text>
+
+  <rect x="197" y="295" width="80"  height="26" rx="13" fill="#68A063" opacity="0.13"/>
+  <text x="237"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#68A063" text-anchor="middle" font-weight="700">Node.js</text>
+
+  <rect x="286" y="295" width="88"  height="26" rx="13" fill="#47A248" opacity="0.13"/>
+  <text x="330"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#66BB6A" text-anchor="middle" font-weight="700">MongoDB</text>
+
+  <rect x="383" y="295" width="88"  height="26" rx="13" fill="#ffffff" opacity="0.1"/>
+  <text x="427"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#dddddd" text-anchor="middle" font-weight="700">Socket.io</text>
+
+  <rect x="480" y="295" width="100" height="26" rx="13" fill="#4CAF50" opacity="0.13"/>
+  <text x="530"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#66BB6A" text-anchor="middle" font-weight="700">Google Maps</text>
+
+  <rect x="589" y="295" width="98"  height="26" rx="13" fill="#A78BFA" opacity="0.13"/>
+  <text x="638"  y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#A78BFA" text-anchor="middle" font-weight="700">Express.js</text>
+
+  <!-- Bottom note -->
+  <text x="400" y="365" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#44445a" text-anchor="middle">Live Tracking · Captain Matching · Secure Trips · Real-Time Updates</text>
+</svg>

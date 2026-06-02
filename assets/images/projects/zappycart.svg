@@ -1,0 +1,67 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgZ" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="55%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="accentZ" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="100%" stop-color="#f7c59f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bgZ)"/>
+
+  <!-- Decorative blobs -->
+  <circle cx="680" cy="70" r="160" fill="#FF6B35" opacity="0.07"/>
+  <circle cx="100" cy="360" r="110" fill="#302b63" opacity="0.6"/>
+  <circle cx="400" cy="200" r="260" fill="#ffffff" opacity="0.015"/>
+
+  <!-- Decorative grid lines -->
+  <line x1="0" y1="0" x2="800" y2="400" stroke="#FF6B35" stroke-width="0.5" opacity="0.1"/>
+  <line x1="0" y1="400" x2="800" y2="0" stroke="#FF6B35" stroke-width="0.5" opacity="0.05"/>
+
+  <!-- Shopping bag icon (top center) -->
+  <!-- Bag body -->
+  <rect x="343" y="95" width="114" height="90" rx="10" fill="none" stroke="url(#accentZ)" stroke-width="5"/>
+  <!-- Bag handle -->
+  <path d="M363,95 C363,62 437,62 437,95" fill="none" stroke="url(#accentZ)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Bag lock dot -->
+  <circle cx="400" cy="140" r="6" fill="#FF6B35" opacity="0.9"/>
+
+  <!-- Title -->
+  <text x="400" y="232" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-size="50" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1.5">ZappyCart</text>
+
+  <!-- Tagline -->
+  <text x="400" y="263" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#a9a9cc" text-anchor="middle" font-weight="400">Full-Stack E-Commerce Platform</text>
+
+  <!-- Divider -->
+  <rect x="310" y="278" width="180" height="2" rx="1" fill="#FF6B35" opacity="0.5"/>
+
+  <!-- Tech badge row -->
+  <rect x="87"  y="295" width="75"  height="26" rx="13" fill="#61DAFB" opacity="0.14"/>
+  <text x="124" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#61DAFB" text-anchor="middle" font-weight="700">React</text>
+
+  <rect x="171" y="295" width="80"  height="26" rx="13" fill="#68A063" opacity="0.14"/>
+  <text x="211" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#68A063" text-anchor="middle" font-weight="700">Node.js</text>
+
+  <rect x="260" y="295" width="88"  height="26" rx="13" fill="#47A248" opacity="0.14"/>
+  <text x="304" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#47A248" text-anchor="middle" font-weight="700">MongoDB</text>
+
+  <rect x="357" y="295" width="70"  height="26" rx="13" fill="#635BFF" opacity="0.14"/>
+  <text x="392" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#8f89ff" text-anchor="middle" font-weight="700">Stripe</text>
+
+  <rect x="436" y="295" width="84"  height="26" rx="13" fill="#FFCA28" opacity="0.14"/>
+  <text x="478" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FFCA28" text-anchor="middle" font-weight="700">Firebase</text>
+
+  <rect x="529" y="295" width="72"  height="26" rx="13" fill="#764ABC" opacity="0.14"/>
+  <text x="565" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#9b73d4" text-anchor="middle" font-weight="700">Redux</text>
+
+  <rect x="610" y="295" width="103" height="26" rx="13" fill="#F97316" opacity="0.14"/>
+  <text x="662" y="312" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#F97316" text-anchor="middle" font-weight="700">Cloudinary</text>
+
+  <!-- Bottom note -->
+  <text x="400" y="365" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#55556a" text-anchor="middle">Admin Dashboard · Cart &amp; Wishlist · Stripe/COD Payments · Role-Based Auth</text>
+</svg>

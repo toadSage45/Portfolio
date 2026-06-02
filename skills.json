@@ -1,11 +1,19 @@
 [
     {
+        "name": "JavaScript",
+        "icon": "https://img.icons8.com/color/48/000000/javascript--v1.png"
+    },
+    {
         "name": "ReactJS",
         "icon": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png"
     },
     {
-        "name": "ExpressJS",
+        "name": "Node.js",
         "icon": "https://img.icons8.com/fluency/48/000000/node-js.png"
+    },
+    {
+        "name": "ExpressJS",
+        "icon": "https://img.icons8.com/ios/48/ffffff/express-js.png"
     },
     {
         "name": "Redux",
@@ -16,20 +24,16 @@
         "icon": "https://img.icons8.com/color/48/000000/firebase.png"
     },
     {
+        "name": "AWS",
+        "icon": "https://img.icons8.com/color/48/000000/amazon-web-services.png"
+    },
+    {
         "name": "Jetpack Compose",
         "icon": "https://img.icons8.com/color/48/000000/jetpack-compose.png"
     },
     {
-        "name": "Hilt",
-        "icon": "https://img.icons8.com/color/48/000000/hilt.png"
-    },
-    {
-        "name": "Socket.IO",
-        "icon": "https://img.icons8.com/color/48/000000/socket-io.png"
-    },
-    {
-        "name": "RoomDB",
-        "icon": "https://img.icons8.com/color/48/000000/room.png"
+        "name": "MongoDB",
+        "icon": "https://img.icons8.com/color/48/000000/mongodb.png"
     },
     {
         "name": "SQL",
@@ -48,10 +52,6 @@
         "icon": "https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"
     },
     {
-        "name": "MongoDB",
-        "icon": "https://img.icons8.com/color/48/000000/mongodb.png"
-    },
-    {
         "name": "Git",
         "icon": "https://img.icons8.com/color/48/000000/git.png"
     },
@@ -60,15 +60,15 @@
         "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
     },
     {
-        "name": "VS Code",
-        "icon": "https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"
-    },
-    {
         "name": "Android Studio",
         "icon": "https://img.icons8.com/color/48/000000/android-studio--v2.png"
     },
     {
         "name": "Postman",
         "icon": "https://img.icons8.com/color/48/000000/postman-api.png"
+    },
+    {
+        "name": "VS Code",
+        "icon": "https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"
     }
 ]

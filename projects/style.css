@@ -198,11 +198,16 @@ header .navbar ul li a:hover{
 .work .box-container{
   display: flex;
   flex-wrap: wrap;
-  gap:1.5rem;
+  gap: 2rem;
   margin: 2rem;
+  justify-content: center;
+}
+.work .box-container .grid-item {
+  flex: 1 1 34rem;
+  max-width: 42rem;
 }
 .work .box-container .box{
-  flex:1 1 30rem;
+  flex: 1 1 30rem;
   border-radius: .5rem;
   box-shadow: 0 .7rem 1rem rgba(0,0,0,.3);
   position: relative;
